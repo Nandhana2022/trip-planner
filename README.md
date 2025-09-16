@@ -1,12 +1,60 @@
-# React + Vite
+Trip Planner
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern web application designed to assist users in planning their trips efficiently. Built with React and Vite, this application offers a seamless user experience for travel enthusiasts.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+User-Friendly Interface: Intuitive design for effortless trip planning.
 
-## Expanding the ESLint configuration
+Fast Refresh: Leveraging Vite's Hot Module Replacement (HMR) for rapid development.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ESLint Integration: Ensures code quality and consistency.
+
+Technologies Used
+
+Frontend: React
+
+Build Tool: Vite
+
+Code Quality: ESLint
+
+Getting Started
+Prerequisites
+
+Ensure you have the following installed:
+
+Node.js
+ (v14.0 or higher)
+
+npm
+ (v6.0 or higher)
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/Nandhana2022/trip-planner.git
+cd trip-planner
+
+
+Install dependencies:
+
+npm install
+
+Running Locally
+
+To start the development server:
+
+npm run dev
+
+
+This will launch the application at http://localhost:3000. Open this URL in your browser to view the app.
+
+Building for Production
+
+To create an optimized production build:
+
+npm run build
+
+
+The production-ready files will be available in the dist directory.
