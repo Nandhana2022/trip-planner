@@ -6,6 +6,8 @@ Features
 
 User-Friendly Interface: Intuitive design for effortless trip planning.
 
+Local Storage: All trip data is saved in the browser’s local storage, so your plans persist between sessions.
+
 Fast Refresh: Leveraging Vite's Hot Module Replacement (HMR) for rapid development.
 
 ESLint Integration: Ensures code quality and consistency.
@@ -58,3 +60,18 @@ npm run build
 
 
 The production-ready files will be available in the dist directory.
+
+Deployment
+
+For deploying the application, consider using platforms like:
+
+Vercel
+
+Netlify
+
+These platforms offer seamless integration with GitHub repositories and provide continuous deployment capabilities.
+
+Data Persistence
+
+All user trip data is stored locally in the browser using local storage. No backend is required. Note that clearing your browser’s storage will erase saved trips.
+
